@@ -71,8 +71,8 @@ const TRANSLATIONS = {
     'cert.4.detail': "Badges de complétion vérifiables : AI Fluency et Claude 101",
     'cert.4.date': "Décembre 2026",
     'cert.5.name': "Microsoft Learn · Power BI",
-    'cert.5.detail': "Parcours de préparation à la certification PL-300 en cours, premier parcours terminé",
-    'cert.5.date': "En cours",
+    'cert.5.detail': "Parcours de préparation à la certification PL-300 terminé : 5 parcours, 22 modules",
+    'cert.5.date': "Décembre 2026",
 
     /* projects */
     'projects.label':   'Projets',
@@ -222,8 +222,8 @@ const TRANSLATIONS = {
     'cert.4.detail': "Verifiable completion badges: AI Fluency and Claude 101",
     'cert.4.date': "December 2026",
     'cert.5.name': "Microsoft Learn · Power BI",
-    'cert.5.detail': "PL-300 certification learning path in progress, first path completed",
-    'cert.5.date': "In progress",
+    'cert.5.detail': "PL-300 certification learning path completed: 5 paths, 22 modules",
+    'cert.5.date': "December 2026",
 
     /* projects */
     'projects.label':   'Projects',
