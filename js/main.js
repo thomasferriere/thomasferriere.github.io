@@ -67,6 +67,12 @@ const TRANSLATIONS = {
     'cert.3.name': "Cisco Networking Academy",
     'cert.3.detail': "Formation : notions de base sur les réseaux",
     'cert.3.date': "Mars 2026",
+    'cert.4.name': "Anthropic · Claude Academy",
+    'cert.4.detail': "Badges de complétion vérifiables : AI Fluency et Claude 101",
+    'cert.4.date': "Décembre 2026",
+    'cert.5.name': "Microsoft Learn · Power BI",
+    'cert.5.detail': "Parcours de préparation à la certification PL-300 en cours, premier parcours terminé",
+    'cert.5.date': "En cours",
 
     /* projects */
     'projects.label':   'Projets',
@@ -78,7 +84,7 @@ const TRANSLATIONS = {
     'proj.type.data':        'Projet IA & Data',
 
     'proj.1.title': "Homelab & tableau de bord de supervision",
-    'proj.1.desc':  "Serveur maison sous Debian : services Docker (Jellyfin, Portainer, Pi-hole), supervision Netdata et Uptime Kuma, tableau de bord FastAPI affichant processeur, mémoire, disque et disponibilité en temps réel, accès distant sécurisé via Tailscale. Projet personnel, développement assisté par IA.",
+    'proj.1.desc':  "Serveur maison sous Debian : services Docker (Jellyfin, Radarr, Home Assistant), supervision Uptime Kuma, tableau de bord FastAPI affichant processeur, mémoire, disque et disponibilité en temps réel, accès distant sécurisé via Tailscale. Projet personnel, développement assisté par IA.",
 
     'proj.2.title': 'Applications Android',
     'proj.2.desc':  "Conception et développement d'applications mobiles en Java avec Android Studio. Interfaces XML et intégration d'API REST.",
@@ -212,6 +218,12 @@ const TRANSLATIONS = {
     'cert.3.name': "Cisco Networking Academy",
     'cert.3.detail': "Training: networking basics",
     'cert.3.date': "March 2026",
+    'cert.4.name': "Anthropic · Claude Academy",
+    'cert.4.detail': "Verifiable completion badges: AI Fluency and Claude 101",
+    'cert.4.date': "December 2026",
+    'cert.5.name': "Microsoft Learn · Power BI",
+    'cert.5.detail': "PL-300 certification learning path in progress, first path completed",
+    'cert.5.date': "In progress",
 
     /* projects */
     'projects.label':   'Projects',
@@ -223,7 +235,7 @@ const TRANSLATIONS = {
     'proj.type.data':        'AI & Data Project',
 
     'proj.1.title': "Homelab & supervision dashboard",
-    'proj.1.desc':  "Home server running Debian: Docker services (Jellyfin, Portainer, Pi-hole), Netdata and Uptime Kuma monitoring, a FastAPI dashboard showing CPU, memory, disk and uptime in real time, and secure remote access via Tailscale. Personal project, AI-assisted development.",
+    'proj.1.desc':  "Home server running Debian: Docker services (Jellyfin, Radarr, Home Assistant), Uptime Kuma monitoring, a FastAPI dashboard showing CPU, memory, disk and uptime in real time, and secure remote access via Tailscale. Personal project, AI-assisted development.",
 
     'proj.2.title': 'Android Applications',
     'proj.2.desc':  "Design and development of mobile applications in Java with Android Studio. XML interfaces and REST API integration.",
@@ -539,7 +551,7 @@ const NETWORK_FR = `
   ├─ Sortant par défaut : ALLOW
   └─ Règles actives :
        ├─ SSH (port 22) : Limité à tailscale0
-       └─ Portainer/Jellyfin : Limité au localhost (Reverse Proxy par Nginx)
+       └─ Jellyfin/Radarr : Limité au localhost (Reverse Proxy par Nginx)
 `;
 
 const NETWORK_EN = `
@@ -552,7 +564,7 @@ const NETWORK_EN = `
   ├─ Default Outbound: ALLOW
   └─ Active Rules:
        ├─ SSH (port 22): Limited to tailscale0
-       └─ Portainer/Jellyfin: Limited to localhost (Proxied via Nginx)
+       └─ Jellyfin/Radarr: Limited to localhost (Proxied via Nginx)
 `;
 
 const HELP_FR = `
