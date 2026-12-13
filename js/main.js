@@ -36,7 +36,7 @@ const TRANSLATIONS = {
     'about.label':   'À propos',
     'about.heading': 'Un peu plus sur moi',
     'about.p1':      "Je termine ma licence informatique à l'Université de La Réunion : mon dernier semestre est en cours de validation par le jury, attestation de réussite à venir. Je cherche un premier poste où mettre à profit mon sens du service, ma rigueur et mes compétences en systèmes d'information et en web.",
-    'about.p2':      "Mon stage de 140 heures en classes de NSI au lycée Lislet Geoffroy m'a confirmé dans cette voie : observer, expliquer et aider chaque élève à progresser. J'aime aussi construire des outils concrets qui résolvent de vrais problèmes : une API, une interface ou un script qui fait gagner du temps. En dehors du code, je m'intéresse à l'écosystème numérique, au cinéma et à la musique.",
+    'about.p2':      "Mon stage de 140 heures en classes de NSI au lycée Lislet Geoffroy m'a confirmé dans cette voie : observer, expliquer et aider chaque élève à progresser. Depuis août 2026, je donne aussi des cours particuliers de NSI pour Anacours, une heure par semaine auprès d'un élève de terminale. J'aime aussi construire des outils concrets qui résolvent de vrais problèmes : une API, une interface ou un script qui fait gagner du temps. En dehors du code, je m'intéresse à l'écosystème numérique, au cinéma et à la musique.",
 
     'about.fact.status.label':   'Statut',
     'about.fact.status.value':   "Licence Informatique en fin de validation",
@@ -97,7 +97,7 @@ const TRANSLATIONS = {
     'proj.subtext.desc': "Projet personnel : analyse de dialogues de sous-titres (.srt) par un modèle de langage 100 % local (Ollama), profil psychologique structuré en JSON (tension, émotion dominante, dynamiques de pouvoir). Backend FastAPI asynchrone, cache SQLite, Docker et tests automatisés. Développement assisté par IA, architecture et intégration personnelles.",
     'proj.type.stage': "Expérience · Stage",
     'proj.stage.title': "Stage NSI · Lycée Lislet Geoffroy",
-    'proj.stage.desc': "Stage de 140 heures en classes de Numérique et Sciences Informatiques à Sainte-Clotilde : observation des cours et aide individualisée aux élèves, en appui de l'enseignant. Une expérience qui a renforcé mon goût du support et de la pédagogie.",
+    'proj.stage.desc': "Stage de 140 heures en classes de Numérique et Sciences Informatiques à Sainte-Clotilde : observation des cours et aide individualisée aux élèves, en appui de l'enseignant. Une expérience qui a renforcé mon goût du support et de la pédagogie, que je prolonge depuis août 2026 par des cours particuliers de NSI pour Anacours (1 h/semaine, élève de terminale).",
     'proj.music.title': "MusicRanker",
     'proj.music.desc': "Projet personnel : application Swift de classement et de découverte musicale, pour organiser et noter ses morceaux favoris.",
 
@@ -181,7 +181,7 @@ const TRANSLATIONS = {
     'about.label':   'About',
     'about.heading': 'A bit more about me',
     'about.p1':      "I am completing my BSc in Computer Science at the University of La Réunion: my final semester is awaiting jury validation, with the graduation certificate to follow. I am looking for a first position where I can put my service mindset, rigour, and skills in information systems and web development to work.",
-    'about.p2':      "My 140-hour internship in NSI (Computer Science) classes at Lislet Geoffroy High School confirmed this path for me: observing, explaining, and helping each student progress. I also enjoy building concrete tools that solve real problems: an API, an interface, or a script that saves time. Outside of code, I follow the tech ecosystem, enjoy cinema and music.",
+    'about.p2':      "My 140-hour internship in NSI (Computer Science) classes at Lislet Geoffroy High School confirmed this path for me: observing, explaining, and helping each student progress. Since August 2026, I have also been giving private NSI lessons for Anacours, one hour a week with a final-year high school student. I also enjoy building concrete tools that solve real problems: an API, an interface, or a script that saves time. Outside of code, I follow the tech ecosystem, enjoy cinema and music.",
 
     'about.fact.status.label':   'Status',
     'about.fact.status.value':   "BSc Computer Science, final validation pending",
@@ -242,7 +242,7 @@ const TRANSLATIONS = {
     'proj.subtext.desc': "Personal project: subtitle dialogue (.srt) analysis by a fully local language model (Ollama), producing a structured JSON psychological profile (tension, dominant emotion, power dynamics). Asynchronous FastAPI backend, SQLite caching, Docker and automated tests. AI-assisted development, personal architecture and integration.",
     'proj.type.stage': "Experience · Internship",
     'proj.stage.title': "NSI Internship · Lislet Geoffroy High School",
-    'proj.stage.desc': "140-hour internship in Computer Science (NSI) classes in Sainte-Clotilde: classroom observation and one-to-one help for students, supporting the teacher. An experience that strengthened my taste for user support and teaching.",
+    'proj.stage.desc': "140-hour internship in Computer Science (NSI) classes in Sainte-Clotilde: classroom observation and one-to-one help for students, supporting the teacher. An experience that strengthened my taste for user support and teaching, which I have continued since August 2026 with private NSI lessons for Anacours (1 hour/week, final-year student).",
     'proj.music.title': "MusicRanker",
     'proj.music.desc': "Personal project: Swift app for ranking and discovering music, to organise and rate favourite tracks.",
 
