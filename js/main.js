@@ -18,7 +18,7 @@ const TRANSLATIONS = {
 
   fr: {
     /* page */
-    'page.title': 'Thomas Ferriere Développeur',
+    'page.title': "Thomas Ferriere · Technicien informatique",
 
     /* nav */
     'nav.about':    'À propos',
@@ -27,27 +27,27 @@ const TRANSLATIONS = {
     'nav.contact':  'Contact',
 
     /* hero */
-    'hero.eyebrow':     'Développeur & Étudiant en Informatique',
-    'hero.sub':         "Je conçois et construis des applications propres, performantes et bien pensées.",
+    'hero.eyebrow':     "Technicien informatique · Support, systèmes d'information et web",
+    'hero.sub':         "Je construis des outils concrets et j'aide les utilisateurs au quotidien : support, systèmes d'information et développement web.",
     'hero.cta.work':    'Voir mes projets',
     'hero.cta.contact': 'Me contacter',
 
     /* about */
     'about.label':   'À propos',
     'about.heading': 'Un peu plus sur moi',
-    'about.p1':      "Je suis étudiant en Licence 3 Informatique à l'Université de La Réunion et candidat au Master Informatique & IA. Passionné par le développement web et mobile, l'administration système et l'automatisation.",
-    'about.p2':      "J'aime construire des outils concrets qui résolvent de vrais problèmes : une API, une interface ou un script qui fait gagner du temps. En dehors du code, je m'intéresse à l'écosystème numérique, au cinéma et à la musique.",
+    'about.p1':      "Je termine ma licence informatique à l'Université de La Réunion : mon dernier semestre est en cours de validation par le jury, attestation de réussite à venir. Je cherche un premier poste où mettre à profit mon sens du service, ma rigueur et mes compétences en systèmes d'information et en web.",
+    'about.p2':      "Mon stage de 140 heures en classes de NSI au lycée Lislet Geoffroy m'a confirmé dans cette voie : observer, expliquer et aider chaque élève à progresser. J'aime aussi construire des outils concrets qui résolvent de vrais problèmes : une API, une interface ou un script qui fait gagner du temps. En dehors du code, je m'intéresse à l'écosystème numérique, au cinéma et à la musique.",
 
     'about.fact.status.label':   'Statut',
-    'about.fact.status.value':   'Étudiant · L3 Informatique',
+    'about.fact.status.value':   "Licence Informatique en fin de validation",
     'about.fact.location.label': 'Localisation',
-    'about.fact.location.value': 'La Réunion, France',
+    'about.fact.location.value': "Saint-Denis, La Réunion",
     'about.fact.edu.label':      'Formation',
-    'about.fact.edu.value':      'Université de La Réunion',
+    'about.fact.edu.value':      "Université de La Réunion (licence informatique)",
     'about.fact.lang.label':     'Langues',
     'about.fact.lang.value':     'Français (natif) · Anglais (intermédiaire)',
     'about.fact.interest.label': 'Intérêts',
-    'about.fact.interest.value': 'Linux · Réseaux · IA · Cinéma',
+    'about.fact.interest.value': "Support utilisateurs · IA locale · Linux · Cinéma",
 
     /* skills */
     'skills.label':   'Compétences',
@@ -61,6 +61,12 @@ const TRANSLATIONS = {
     'cert.1.name':     'SecNumacadémie ANSSI',
     'cert.1.detail':   'MOOC cybersécurité · 100 % aux 4 modules',
     'cert.1.date':     'Mars 2024',
+    'cert.2.name': "Pix · Avancé 1",
+    'cert.2.detail': "Certification Pix : données, environnements numériques, accompagnement",
+    'cert.2.date': "Décembre 2025",
+    'cert.3.name': "Cisco Networking Academy",
+    'cert.3.detail': "Formation : notions de base sur les réseaux",
+    'cert.3.date': "Mars 2026",
 
     /* projects */
     'projects.label':   'Projets',
@@ -71,8 +77,8 @@ const TRANSLATIONS = {
     'proj.type.entrepreneur':'Projet entrepreneurial',
     'proj.type.data':        'Projet IA & Data',
 
-    'proj.1.title': 'Serveur Linux / Homelab',
-    'proj.1.desc':  "Serveur maison complet : Docker (Jellyfin, Portainer, Pi-hole), monitoring Netdata & Uptime Kuma, API Flask de supervision, réseau privé sécurisé via Tailscale.",
+    'proj.1.title': "Homelab & tableau de bord de supervision",
+    'proj.1.desc':  "Serveur maison sous Debian : services Docker (Jellyfin, Portainer, Pi-hole), supervision Netdata et Uptime Kuma, tableau de bord FastAPI affichant processeur, mémoire, disque et disponibilité en temps réel, accès distant sécurisé via Tailscale. Projet personnel, développement assisté par IA.",
 
     'proj.2.title': 'Applications Android',
     'proj.2.desc':  "Conception et développement d'applications mobiles en Java avec Android Studio. Interfaces XML et intégration d'API REST.",
@@ -83,19 +89,24 @@ const TRANSLATIONS = {
     'proj.4.title': 'Gestion de ventes',
     'proj.4.desc':  "Automatisation de la gestion via Excel : tableaux croisés dynamiques, formules avancées, reporting automatisé pour le suivi des commandes et recettes.",
 
-    'proj.oracle.title': 'Oracle 2026',
-    'proj.oracle.desc':  "Pipeline de données automatisé pour la CDM 2026 : scraping ESPN & RSS presse sportive, indice de risque calculé par triggers PostgreSQL, pronostics générés par llama3 (Ollama local), dashboard FastAPI. Zéro donnée externe, zéro intervention manuelle.",
+    'proj.oracle.title': "WorldCup AI Predictor",
+    'proj.oracle.desc':  "Projet personnel : pipeline de données pour la Coupe du monde 2026. Ingestion automatisée ESPN et flux RSS de la presse sportive, indice de risque calculé dans PostgreSQL, pronostics générés par un modèle local (Ollama) avec niveau de confiance et explication, tableau de bord FastAPI. Développement assisté par IA, architecture et intégration personnelles.",
 
-    'proj.type.subtext': 'Projet Ingénieur & IA',
+    'proj.type.subtext': "Projet personnel · IA locale",
     'proj.subtext.title': 'Subtext AI',
-    'proj.subtext.desc': "Application full-stack d'analyse psychologique de scénarios propulsée par des LLMs locaux. Backend asynchrone (FastAPI), cache MD5 (SQLite), conteneurisation (Docker) et pipeline CI/CD automatisé.",
+    'proj.subtext.desc': "Projet personnel : analyse de dialogues de sous-titres (.srt) par un modèle de langage 100 % local (Ollama), profil psychologique structuré en JSON (tension, émotion dominante, dynamiques de pouvoir). Backend FastAPI asynchrone, cache SQLite, Docker et tests automatisés. Développement assisté par IA, architecture et intégration personnelles.",
+    'proj.type.stage': "Expérience · Stage",
+    'proj.stage.title': "Stage NSI · Lycée Lislet Geoffroy",
+    'proj.stage.desc': "Stage de 140 heures en classes de Numérique et Sciences Informatiques à Sainte-Clotilde : observation des cours et aide individualisée aux élèves, en appui de l'enseignant. Une expérience qui a renforcé mon goût du support et de la pédagogie.",
+    'proj.music.title': "MusicRanker",
+    'proj.music.desc': "Projet personnel : application Swift de classement et de découverte musicale, pour organiser et noter ses morceaux favoris.",
 
     'card.github.label': 'Voir sur GitHub ↗',
 
     /* contact */
     'contact.label':          'Contact',
     'contact.heading':        'Travaillons ensemble',
-    'contact.sub':            "Vous avez un projet, une opportunité ou simplement envie d'échanger ? Je suis disponible et je réponds rapidement.",
+    'contact.sub':            "Vous recrutez pour un poste en support, systèmes d'information ou développement web ? Je suis disponible pour un premier poste et je réponds rapidement.",
     'contact.email.label':    'Email',
     'contact.email.action':   "M'écrire ↗",
     'contact.github.label':   'GitHub',
@@ -103,8 +114,8 @@ const TRANSLATIONS = {
     'contact.linkedin.label': 'LinkedIn',
     'contact.linkedin.action':'Mon profil ↗',
     'contact.location.label': 'Localisation',
-    'contact.location.value': 'La Réunion, France (UTC+4)',
-    'contact.location.status': 'Disponible pour échanger',
+    'contact.location.value': "Saint-Denis, La Réunion (UTC+4)",
+    'contact.location.status': "Disponible pour un premier poste",
 
     /* form */
     'form.name':       'Nom',
@@ -130,11 +141,11 @@ const TRANSLATIONS = {
     'lab.terminal.welcome': 'Bienvenue sur la console Homelab. Cliquez sur les boutons ci-dessus pour lancer des commandes ou saisissez "help".',
     'lab.info.sub':         'Infrastructure & Auto-hébergement',
     'lab.info.p1':          "J'auto-héberge mes outils de développement et de divertissement sur un serveur dédié sous Debian. Cet environnement de laboratoire me permet de mettre en pratique Docker, l'administration système Linux et la sécurité réseau.",
-    'lab.info.p2':          "L'accès à distance est entièrement sécurisé via Tailscale (VPN Mesh privé) et les flux internes sont monitorés en permanence pour garantir la disponibilité.",
-    'lab.feat.docker':      'Conteneurisation et orchestration des applications.',
+    'lab.info.p2':          "L'accès à distance est sécurisé via Tailscale (VPN maillé privé) et les services sont supervisés en continu pour suivre leur disponibilité.",
+    'lab.feat.docker':      "Conteneurisation des services avec Docker Compose.",
     'lab.feat.vpn':         'Réseau maillé sécurisé pour un accès distant sans ouvrir de ports sur ma box.',
     'lab.feat.monitor':     'Suivi des ressources système et alertes de disponibilité.',
-    'hero.status.live':     'En ligne depuis La Réunion · ',
+    'hero.status.live':     "En ligne depuis Saint-Denis · ",
     'theme.light': 'Mode Clair',
     'theme.dark': 'Mode Sombre',
 
@@ -144,15 +155,15 @@ const TRANSLATIONS = {
     'arch.card1.title': 'Architecture Logicielle',
     'arch.card1.desc': "Conception d'un backend asynchrone sous FastAPI. Optimisation des temps d'inférence via un système de cache MD5 sur SQLite.",
     'arch.card2.title': 'DevOps & CI/CD',
-    'arch.card2.desc': "Pipeline d'automatisation complet avec GitHub Actions : tests, build d'images Docker, et déploiement continu sécurisé.",
+    'arch.card2.desc': "Pipeline d'automatisation avec GitHub Actions : tests automatisés et build d'images Docker sur mes projets personnels.",
     'arch.card3.title': 'Qualité & Méthode',
-    'arch.card3.desc': "Développement piloté par la documentation, approche Clean Code, versioning strict Gitflow et monitoring haute disponibilité.",
+    'arch.card3.desc': "Code documenté et lisible, versioning Git rigoureux, supervision de mes services auto-hébergés.",
 
   },
 
   en: {
     /* page */
-    'page.title': 'Thomas Ferriere Developer',
+    'page.title': "Thomas Ferriere · IT Technician",
 
     /* nav */
     'nav.about':    'About',
@@ -161,27 +172,27 @@ const TRANSLATIONS = {
     'nav.contact':  'Contact',
 
     /* hero */
-    'hero.eyebrow':     'Developer & Computer Science Student',
-    'hero.sub':         'I design and build clean, performant, well-considered applications.',
+    'hero.eyebrow':     "IT Technician · Support, information systems and web",
+    'hero.sub':         "I build practical tools and support users day to day: user support, information systems and web development.",
     'hero.cta.work':    'View my work',
     'hero.cta.contact': 'Get in touch',
 
     /* about */
     'about.label':   'About',
     'about.heading': 'A bit more about me',
-    'about.p1':      "I'm a third-year Computer Science student at the University of La Réunion, prospective Master's in CS & AI. I'm passionate about web and mobile development, system administration, and automation.",
-    'about.p2':      "I like building concrete tools that solve real problems: an API, an interface, or a script that saves time. Outside of code, I follow the tech ecosystem, enjoy cinema and music.",
+    'about.p1':      "I am completing my BSc in Computer Science at the University of La Réunion: my final semester is awaiting jury validation, with the graduation certificate to follow. I am looking for a first position where I can put my service mindset, rigour, and skills in information systems and web development to work.",
+    'about.p2':      "My 140-hour internship in NSI (Computer Science) classes at Lislet Geoffroy High School confirmed this path for me: observing, explaining, and helping each student progress. I also enjoy building concrete tools that solve real problems: an API, an interface, or a script that saves time. Outside of code, I follow the tech ecosystem, enjoy cinema and music.",
 
     'about.fact.status.label':   'Status',
-    'about.fact.status.value':   'Student · BSc Computer Science',
+    'about.fact.status.value':   "BSc Computer Science, final validation pending",
     'about.fact.location.label': 'Location',
-    'about.fact.location.value': 'La Réunion, France',
+    'about.fact.location.value': "Saint-Denis, La Réunion",
     'about.fact.edu.label':      'Education',
-    'about.fact.edu.value':      'University of La Réunion',
+    'about.fact.edu.value':      "University of La Réunion (BSc Computer Science)",
     'about.fact.lang.label':     'Languages',
     'about.fact.lang.value':     'French (native) · English (intermediate)',
     'about.fact.interest.label': 'Interests',
-    'about.fact.interest.value': 'Linux · Networking · AI · Cinema',
+    'about.fact.interest.value': "User support · Local AI · Linux · Cinema",
 
     /* skills */
     'skills.label':   'Skills',
@@ -195,6 +206,12 @@ const TRANSLATIONS = {
     'cert.1.name':     'SecNumacadémie ANSSI',
     'cert.1.detail':   'Cybersecurity MOOC · 100% on all 4 modules',
     'cert.1.date':     'March 2024',
+    'cert.2.name': "Pix · Advanced 1",
+    'cert.2.detail': "Pix certification: data, digital environments, user support",
+    'cert.2.date': "December 2025",
+    'cert.3.name': "Cisco Networking Academy",
+    'cert.3.detail': "Training: networking basics",
+    'cert.3.date': "March 2026",
 
     /* projects */
     'projects.label':   'Projects',
@@ -205,8 +222,8 @@ const TRANSLATIONS = {
     'proj.type.entrepreneur':'Entrepreneurial project',
     'proj.type.data':        'AI & Data Project',
 
-    'proj.1.title': 'Linux Server / Homelab',
-    'proj.1.desc':  "Full home server running Linux with Docker (Jellyfin, Portainer, Pi-hole), Netdata & Uptime Kuma monitoring, Flask supervision API, and a private network via Tailscale.",
+    'proj.1.title': "Homelab & supervision dashboard",
+    'proj.1.desc':  "Home server running Debian: Docker services (Jellyfin, Portainer, Pi-hole), Netdata and Uptime Kuma monitoring, a FastAPI dashboard showing CPU, memory, disk and uptime in real time, and secure remote access via Tailscale. Personal project, AI-assisted development.",
 
     'proj.2.title': 'Android Applications',
     'proj.2.desc':  "Design and development of mobile applications in Java with Android Studio. XML interfaces and REST API integration.",
@@ -217,19 +234,24 @@ const TRANSLATIONS = {
     'proj.4.title': 'Sales Management',
     'proj.4.desc':  "Automated sales management with Excel: pivot tables, advanced formulas, and automated reporting for order and revenue tracking.",
 
-    'proj.oracle.title': 'Oracle 2026',
-    'proj.oracle.desc':  "Automated data pipeline for the 2026 World Cup: ESPN & sports-press RSS scraping, risk index computed via PostgreSQL triggers, match predictions from local llama3 (Ollama), FastAPI dashboard. Zero external data, zero manual intervention.",
+    'proj.oracle.title': "WorldCup AI Predictor",
+    'proj.oracle.desc':  "Personal project: data pipeline for the 2026 World Cup. Automated ESPN and sports-press RSS ingestion, risk index computed in PostgreSQL, predictions generated by a local model (Ollama) with a confidence level and explanation, FastAPI dashboard. AI-assisted development, personal architecture and integration.",
 
-    'proj.type.subtext': 'Engineering & AI Project',
+    'proj.type.subtext': "Personal project · Local AI",
     'proj.subtext.title': 'Subtext AI',
-    'proj.subtext.desc': "Full-stack psychological screenplay analysis app powered by local LLMs. Features an asynchronous backend (FastAPI), MD5 caching (SQLite), Docker containerisation, and an automated CI/CD pipeline.",
+    'proj.subtext.desc': "Personal project: subtitle dialogue (.srt) analysis by a fully local language model (Ollama), producing a structured JSON psychological profile (tension, dominant emotion, power dynamics). Asynchronous FastAPI backend, SQLite caching, Docker and automated tests. AI-assisted development, personal architecture and integration.",
+    'proj.type.stage': "Experience · Internship",
+    'proj.stage.title': "NSI Internship · Lislet Geoffroy High School",
+    'proj.stage.desc': "140-hour internship in Computer Science (NSI) classes in Sainte-Clotilde: classroom observation and one-to-one help for students, supporting the teacher. An experience that strengthened my taste for user support and teaching.",
+    'proj.music.title': "MusicRanker",
+    'proj.music.desc': "Personal project: Swift app for ranking and discovering music, to organise and rate favourite tracks.",
 
     'card.github.label': 'View on GitHub ↗',
 
     /* contact */
     'contact.label':          'Contact',
     'contact.heading':        "Let's work together",
-    'contact.sub':            "Have a project, an opportunity, or just want to chat? I'm available and reply quickly.",
+    'contact.sub':            "Hiring for a role in user support, information systems or web development? I am available for a first position and reply quickly.",
     'contact.email.label':    'Email',
     'contact.email.action':   'Write me ↗',
     'contact.github.label':   'GitHub',
@@ -237,8 +259,8 @@ const TRANSLATIONS = {
     'contact.linkedin.label': 'LinkedIn',
     'contact.linkedin.action':'My profile ↗',
     'contact.location.label': 'Location',
-    'contact.location.value': 'La Réunion, France (UTC+4)',
-    'contact.location.status': 'Available to chat',
+    'contact.location.value': "Saint-Denis, La Réunion (UTC+4)",
+    'contact.location.status': "Available for a first position",
 
     /* form */
     'form.name':       'Name',
@@ -264,11 +286,11 @@ const TRANSLATIONS = {
     'lab.terminal.welcome': 'Welcome to the Homelab console. Click the buttons above to run commands or type "help".',
     'lab.info.sub':         'Infrastructure & Self-Hosting',
     'lab.info.p1':          'I self-host my development and media tools on a dedicated Debian home server. This laboratory environment allows me to put Docker, Linux system administration, and network security into practice.',
-    'lab.info.p2':          'Remote access is fully secured via Tailscale (private mesh VPN), and internal traffic is monitored constantly to ensure high availability.',
-    'lab.feat.docker':      'Containerisation and orchestration of services.',
+    'lab.info.p2':          "Remote access is secured via Tailscale (private mesh VPN), and services are monitored continuously to track their availability.",
+    'lab.feat.docker':      "Service containerisation with Docker Compose.",
     'lab.feat.vpn':         'Secured mesh network for remote access without exposing public ports.',
     'lab.feat.monitor':     'System resource monitoring and uptime alerts.',
-    'hero.status.live':     'Online from La Réunion · ',
+    'hero.status.live':     "Online from Saint-Denis · ",
     'theme.light': 'Light Mode',
     'theme.dark': 'Dark Mode',
 
@@ -278,9 +300,9 @@ const TRANSLATIONS = {
     'arch.card1.title': 'Software Architecture',
     'arch.card1.desc': 'Designing an asynchronous backend using FastAPI. Inferences optimized via an MD5 caching system on SQLite.',
     'arch.card2.title': 'DevOps & CI/CD',
-    'arch.card2.desc': 'Complete automation pipeline with GitHub Actions: testing, Docker image building, and secure continuous deployment.',
+    'arch.card2.desc': "Automation pipeline with GitHub Actions: automated tests and Docker image builds on my personal projects.",
     'arch.card3.title': 'Quality & Methodology',
-    'arch.card3.desc': 'Documentation-driven development, Clean Code approach, strict Gitflow versioning and high availability monitoring.',
+    'arch.card3.desc': "Documented, readable code, careful Git versioning, and monitoring of my self-hosted services.",
 
   },
 };
@@ -495,7 +517,7 @@ const DOCKER_FR = `
 d7a46e12bb03   pihole/pihole         Up 42 days     53/udp, 53/tcp, 80/tcp
 8f828a2a88e9   louislam/uptime-kuma  Up 12 days     127.0.0.1:3001->3001/tcp
 9c8a77b10291   portainer/portainer   Up 42 days     127.0.0.1:9443->9443/tcp
-0e118ba8e34f   homelab-supervision   Up 12 days     127.0.0.1:5000->5000/tcp (Flask API)
+0e118ba8e34f   homelab-supervision   Up 12 days     127.0.0.1:8000->8000/tcp (FastAPI)
 `;
 
 const DOCKER_EN = `
@@ -504,7 +526,7 @@ const DOCKER_EN = `
 d7a46e12bb03   pihole/pihole         Up 42 days     53/udp, 53/tcp, 80/tcp
 8f828a2a88e9   louislam/uptime-kuma  Up 12 days     127.0.0.1:3001->3001/tcp
 9c8a77b10291   portainer/portainer   Up 42 days     127.0.0.1:9443->9443/tcp
-0e118ba8e34f   homelab-supervision   Up 12 days     127.0.0.1:5000->5000/tcp (Flask API)
+0e118ba8e34f   homelab-supervision   Up 12 days     127.0.0.1:8000->8000/tcp (FastAPI)
 `;
 
 const NETWORK_FR = `
